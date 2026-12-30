@@ -8,9 +8,9 @@
 
 </div>
 
----
-
 ## 🧑‍💻 About Me
+
+<div align="center">
 
 ```python
 class Developer:
@@ -20,18 +20,11 @@ class Developer:
         self.role = "Aspiring AI Engineer"
         self.languages = ["Python", "C", "Rust"]
         self.interests = [
-            "Artificial Intelligence",
             "Machine Learning",
             "Deep Learning",
-            "LLMs & RAG",
-            "AI Agents",
-            "System Programming"
-        ]
-        self.currently_learning = [
-            "PyTorch",
-            "LangGraph",
-            "FastAPI",
-            "Docker"
+            "LLMs",
+            "RAG",
+            "AI Agents"
         ]
 
     def say_hi(self):
@@ -40,7 +33,6 @@ class Developer:
 
 me = Developer()
 me.say_hi()
-```
 
 - 🎓 Computer Science Student
 - 🧠 Passionate about Artificial Intelligence and Machine Learning.
