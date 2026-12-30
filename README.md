@@ -1,19 +1,12 @@
-## Hi there 👋
-
-&#x20;\<div align="center">
-
 # 👋 Hey, I'm Sonu Yadav
+
+<div align="center">
 
 ### AI/ML Developer | Python Programmer | Technology Enthusiast
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Intelligent+Systems+%F0%9F%A7%A0;Learning+Machine+Learning+%26+Deep+Learning;Exploring+LLMs+%2C+RAG+%26+AI+Agents;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Intelligent+Systems+%F0%9F%A7%A0;Learning+Machine+Learning+%26+Deep+Learning;Exploring+LLMs+%2C+RAG+%26+AI+Agents;Always+Learning.+Always+Building)." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Intelligent+Systems+%F0%9F%A7%A0;Learning+Machine+Learning+%26+Deep+Learning;Exploring+LLMs%2C+RAG+%26+AI+Agents;Always+Learning.+Always+Building" alt="Typing SVG" />
 
-\<br/>
-
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -25,7 +18,7 @@ class Developer:
     def __init__(self):
         self.name = "Sonu Yadav"
         self.role = "Aspiring AI Engineer"
-        self.language = ["Python", "C", "Rust"]
+        self.languages = ["Python", "C", "Rust"]
         self.interests = [
             "Artificial Intelligence",
             "Machine Learning",
@@ -58,101 +51,83 @@ me.say_hi()
 
 ---
 
-
 ## ⚡ Tech Stack & Technologies
 
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,rust&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,c,rust&theme=dark" alt="Programming Languages" />
 </p>
 
 ### 🧠 Machine Learning & Deep Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch" />
+  <img src="https://skillicons.dev/icons?i=numpy&theme=dark" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 </p>
 
 ### 🤖 AI Engineering
 
 <p>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge" alt="LLMs" />
 </p>
 
-### ⚙️ Backend & Tools
+### ⚙️ Backend & Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,git,github,linux,vscode,docker&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=fastapi,git,github,linux,vscode,docker&theme=dark" alt="Backend and Developer Tools" />
 </p>
 
 ### 📚 Currently Exploring
 
 <p>
-<img src="https://img.shields.io/badge/Rust-Learning-black?style=flat-square&logo=rust" />
-<img src="https://img.shields.io/badge/Docker-Learning-blue?style=flat-square&logo=docker" />
-<img src="https://img.shields.io/badge/Deep_Learning-Exploring-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Rust-Learning-black?style=flat-square&logo=rust" alt="Rust Learning" />
+  <img src="https://img.shields.io/badge/Docker-Learning-blue?style=flat-square&logo=docker" alt="Docker Learning" />
+  <img src="https://img.shields.io/badge/Deep_Learning-Exploring-orange?style=flat-square" alt="Deep Learning" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project               | Description                                        |
-| --------------------- | -------------------------------------------------- |
-| 🤖 AI Research Agent  | Research assistant using AI and document retrieval |
-| 📄 Multi-PDF Analyzer | Chat with multiple PDF documents                   |
-| 🧠 LangGraph Projects | Exploring stateful AI agent workflows              |
+| Project | Description |
+|---|---|
+| 🤖 AI Research Agent | Research assistant using AI and document retrieval |
+| 📄 Multi-PDF Analyzer | Chat with multiple PDF documents |
+| 🧠 LangGraph Projects | Exploring stateful AI agent workflows |
 
-Explore my repositories:
-
-
+**Explore my repositories:** [github.com/sonu860](https://github.com/sonu860)
 
 ---
-
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%"
-src="https://github-stats-extended.vercel.app/api?username=sonu860&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-alt="GitHub Stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=sonu860&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 
-<img width="49%"
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=sonu860&layout=compact&theme=tokyonight&hide_border=true"
-alt="Top Languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sonu860&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <br/><br/>
 
-<img width="70%"
-src="https://streak-stats.demolab.com?user=sonu860&theme=tokyonight&hide_border=true"
-alt="GitHub Streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=sonu860&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
 ---
-
 
 ## 🐍 Contribution Activity
 
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
@@ -172,17 +147,16 @@ alt="GitHub Streak" />
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/sonu860](https://github.com/sonu860)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/sonu860">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 ### 💡 Learn. Build. Experiment. Repeat.
 
 **Thanks for visiting my profile! ⭐**
 
-\</div>
-
+</div>
