@@ -112,19 +112,26 @@ Explore my repositories:
 
 ---
 
+
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sonu860&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sonu860\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=sonu860&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+alt="GitHub Stats" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sonu860&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sonu860\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=sonu860&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=sonu860&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sonu860\&theme=tokyonight\&hide_border=true)" />
+<img width="70%"
+src="https://streak-stats.demolab.com?user=sonu860&theme=tokyonight&hide_border=true"
+alt="GitHub Streak" />
 
-\</div>
+</div>
 
 ---
 
