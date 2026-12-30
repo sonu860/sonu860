@@ -58,25 +58,43 @@ me.say_hi()
 
 ---
 
-## ⚡ Tech Stack & Tools
+
+## ⚡ Tech Stack & Technologies
 
 ### 💻 Programming Languages
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,rust,js&theme=dark](https://skillicons.dev/icons?i=python,c,rust,js\&theme=dark)" />
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,rust&theme=dark" />
+</p>
 
-### 🧠 AI / Machine Learning
+### 🧠 Machine Learning & Deep Learning
 
-\<p> \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn\&theme=dark)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,numpy&theme=dark" />
+</p>
 
-### ⚙️ Backend & Development
+### 🤖 AI Engineering
 
-\<p> \<img src="[https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=fastapi,docker,git,github,linux,vscode\&theme=dark)" /> \</p>
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-FF6F00?style=for-the-badge" />
+</p>
 
-### 🔗 AI Engineering
+### ⚙️ Backend & Tools
 
-\<p> \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge](https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/LLM-FF6F00?style=for-the-badge](https://img.shields.io/badge/LLM-FF6F00?style=for-the-badge)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,git,github,linux,vscode,docker&theme=dark" />
+</p>
+
+### 📚 Currently Exploring
+
+<p>
+<img src="https://img.shields.io/badge/Rust-Learning-black?style=flat-square&logo=rust" />
+<img src="https://img.shields.io/badge/Docker-Learning-blue?style=flat-square&logo=docker" />
+<img src="https://img.shields.io/badge/Deep_Learning-Exploring-orange?style=flat-square" />
+</p>
 
 ---
 
@@ -110,13 +128,27 @@ Explore my repositories:
 
 ---
 
+
 ## 🐍 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake Animation" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/sonu860/sonu860/output/github-contribution-grid-snake.svg"
+  />
+</picture>
 
-\</div>
+</div>
 
 ---
 
