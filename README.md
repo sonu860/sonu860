@@ -8,13 +8,11 @@
 
 </div>
 
----
 
-## 🧑‍💻 About Me
+<h2>🧑‍💻 About Me</h2>
 
-<div align="center">
-
-```python
+<pre>
+<code class="language-python">
 class Developer:
 
     def __init__(self):
@@ -49,9 +47,8 @@ class Developer:
 
 me = Developer()
 me.say_hi()
-```
-
-</div>
+</code>
+</pre>
 
 - 🎓 Computer Science Student
 - 🧠 Passionate about Artificial Intelligence and Machine Learning.
@@ -60,7 +57,8 @@ me.say_hi()
 - 🔬 Interested in AI research and intelligent systems.
 - 🚀 Believe in learning by building real-world projects.
 
----
+
+
 
 ## ⚡ Tech Stack & Technologies
 
